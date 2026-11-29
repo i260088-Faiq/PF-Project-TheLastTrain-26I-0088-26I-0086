@@ -10,6 +10,10 @@ const char CONN_WINDOW      = 'W'; // Window traversal
 const char CONN_LOCKED_DOOR = 'L'; // Locked door (requires Master Key)
 const char CONN_SOLID_WALL  = '#'; // Wall partition (impassable)
 
+const char CONN_STAIRS      = 'S'; // Staircase
+const char CONN_LIFT1       = '1'; // Lift 1 (also marks the shaft in building.txt)
+const char CONN_LIFT2       = '2'; // Lift 2
+
 // Entity / Item Character Symbols (Stored in 2D/3D char arrays)
 const char ENT_NONE             = ' ';
 const char ENT_MASTER_KEY       = '<'; // Master Key
@@ -47,5 +51,22 @@ const int OBJ_TRAIN_PREPARED    = 13;
 const int OBJ_MISSION_WON       = 14;
 const int OBJ_MISSION_FAILED    = 15;
 const int NUM_OBJECTIVES        = 16;
+
+// Display names (index = floor-1, room-1 / objective index)
+const char* const ROOM_NAMES[NUM_FLOORS][ROOMS_PER_FLOOR] = {
+    { "Entrance Lobby",  "Reception",          "Waiting Area",         "Utility Room" },
+    { "Lounge",          "Archive",            "Lab",                  "Meeting Room" },
+    { "Stairwell Annex", "Security Vestibule", "Animal Room",          "Control Room" },
+    { "First Aid Station","Medical Room",      "Maintenance Corridor", "Office" },
+    { "Security Room",   "Train Boarding Platform", "Storage Room",    "Observation Deck" }
+};
+const char* const OBJECTIVE_NAMES[NUM_OBJECTIVES] = {
+    "Master Key collected (+10)", "Clue Digit 4 found (+10)", "Clue Digit 2 found (+10)",
+    "Clue Digit 7 found (+10)", "Cabinet unlocked with code 427 (+30)", "Train Key acquired (+10)",
+    "Fuse collected", "Fuse installed at Control Panel (+20)", "Lift Pass collected (+20)",
+    "Lift 2 operational (fuse + pass)", "Injured Passenger rescued (+100)", "Cat Carrier collected",
+    "Cat secured (+100)", "Train prepared & boarded (+100)", "Full mission victory bonus (+100)",
+    "Mission failed"
+};
 
 #endif // STATE_H

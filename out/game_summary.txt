@@ -1,0 +1,22 @@
+THE LAST TRAIN - FINAL REPORT
+Result           : DEFEAT / NOT COMPLETED
+Final Score      : 220
+Remaining Energy : 45
+Remaining Time   : 0
+
+OBJECTIVES
+[x] Master Key collected (+10)
+[x] Clue Digit 4 found (+10)
+[x] Clue Digit 2 found (+10)
+[x] Clue Digit 7 found (+10)
+[x] Cabinet unlocked with code 427 (+30)
+[x] Train Key acquired (+10)
+[x] Fuse collected
+[x] Fuse installed at Control Panel (+20)
+[x] Lift Pass collected (+20)
+[x] Lift 2 operational (fuse + pass)
+[x] Injured Passenger rescued (+100)
+[x] Cat Carrier collected
+[ ] Cat secured (+100)
+[ ] Train prepared & boarded (+100)
+[ ] Full mission victory bonus (+100)

@@ -55,4 +55,10 @@ const int SCORE_LIFT_PASS           = 20;
 const int SCORE_PREPARE_TRAIN       = 100;
 const int SCORE_MISSION_VICTORY     = 100;
 
+// --- Additions ---
+const int RESOURCE_CAP          = 100;   // Energy and Time are clamped to 0..100
+const int EMERGENCY_TRIPS       = 3;     // trips granted by the Emergency Access Card
+const char* const SAVE_FILE     = "../.././out/savegame.txt";
+const char* const SUMMARY_FILE  = "../.././out/game_summary.txt";
+
 #endif // CONFIG_H
